@@ -1,0 +1,5 @@
+name: hermes-screen-rfb
+label: External RFB Screen
+kind: standalone
+version: 0.1.0
+description: Attach Bot Screen to a private websockify server. Requires the screen provider API in PR 168134.
