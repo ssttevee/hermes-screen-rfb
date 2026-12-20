@@ -39,6 +39,7 @@ docker network disconnect "$n-out" "$n-fox"
 run env PYTHONPATH=/core:/work/py HERMES_HOME=/work/upstream python -m pytest -c /dev/null --noconftest tests/bots/desktop/test_bot_desktop_screen_provider.py -q -p no:cacheprovider
 run python /plugin/tests/probe.py
 run python /plugin/tests/faults.py
+run python /plugin/tests/cooperative.py
 run env ESBUILD_BINARY_PATH=/tmp/esbuild timeout 65 python -u /plugin/tests/bridge.py
 run python -m hermes_cli.main plugins validate /plugin
 run python -m hermes_cli.main plugins doctor --ci hermes-screen-rfb
